@@ -1,0 +1,21 @@
+product_id,product_name,price
+EG1,Electric Guitar,349.99
+AG1,Acoustic Guitar,249.99
+BG1,Bass Guitar,299.99
+SAX1,Saxophone,429.99
+PNO1,Piano,499.99
+DRM1,Drum Kit,459.99
+VLN1,Violin,189.99
+UKE1,Ukulele,49.99
+FLT1,Flute,159.99
+TRP1,Trumpet,219.99
+CEL1,Cello,389.99
+CLR1,Clarinet,179.99
+KBD1,Keyboard,299.99
+HRM1,Harmonica,29.99
+BNJ1,Banjo,199.99
+MND1,Mandolin,169.99
+TRB1,Trombone,279.99
+HRP1,Harp,489.99
+TMB1,Tambourine,19.99
+CJN1,Cajon,89.99
